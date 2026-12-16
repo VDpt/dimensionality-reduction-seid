@@ -1,0 +1,283 @@
+{
+  "bc_shape": [
+    569,
+    30
+  ],
+  "variance_lowest5": {
+    "concavity error": 0.0058,
+    "area error": 0.0072,
+    "fractal dimension error": 0.0084,
+    "perimeter error": 0.0091,
+    "radius error": 0.0101
+  },
+  "variance_dropped": [
+    "concavity error",
+    "area error",
+    "fractal dimension error",
+    "perimeter error",
+    "radius error",
+    "smoothness error",
+    "symmetry error",
+    "concave points error",
+    "worst fractal dimension",
+    "texture error",
+    "worst symmetry"
+  ],
+  "corr_pairs_gt_0.90": 21,
+  "corr_top_pairs": {
+    "mean radius | mean perimeter": 0.998,
+    "worst radius | worst perimeter": 0.994,
+    "mean radius | mean area": 0.987,
+    "mean perimeter | mean area": 0.987,
+    "worst radius | worst area": 0.984,
+    "worst perimeter | worst area": 0.978
+  },
+  "corr_dropped": [
+    "mean perimeter",
+    "mean area",
+    "mean concave points",
+    "perimeter error",
+    "area error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst concave points"
+  ],
+  "corr_kept_count": 20,
+  "anova_top8": [
+    "worst concave points",
+    "worst perimeter",
+    "mean concave points",
+    "worst radius",
+    "mean perimeter",
+    "worst area",
+    "mean radius",
+    "mean area"
+  ],
+  "mi_top8": [
+    "worst perimeter",
+    "worst area",
+    "worst radius",
+    "mean concave points",
+    "worst concave points",
+    "mean perimeter",
+    "mean concavity",
+    "mean radius"
+  ],
+  "anova_mi_overlap_top8": 7,
+  "rfe_8": [
+    "mean concave points",
+    "radius error",
+    "area error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst concave points"
+  ],
+  "l1_kept_count": 9,
+  "l1_kept": [
+    "mean concave points",
+    "radius error",
+    "worst radius",
+    "worst texture",
+    "worst area",
+    "worst smoothness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry"
+  ],
+  "rf_top8": [
+    "worst perimeter",
+    "worst radius",
+    "worst concave points",
+    "worst area",
+    "mean concave points",
+    "mean perimeter",
+    "mean concavity",
+    "mean area"
+  ],
+  "rf_top8_importance": {
+    "worst perimeter": 0.137,
+    "worst radius": 0.121,
+    "worst concave points": 0.119,
+    "worst area": 0.097,
+    "mean concave points": 0.093,
+    "mean perimeter": 0.056,
+    "mean concavity": 0.052,
+    "mean area": 0.049
+  },
+  "selection_cv": {
+    "All 30 features": [
+      0.976,
+      0.011
+    ],
+    "Correlation filter (|r|>0.90)": [
+      0.975,
+      0.013
+    ],
+    "ANOVA top-8": [
+      0.951,
+      0.023
+    ],
+    "Mutual-info top-8": [
+      0.951,
+      0.023
+    ],
+    "RFE-logistic 8": [
+      0.963,
+      0.011
+    ],
+    "L1-logistic selector": [
+      0.968,
+      0.015
+    ],
+    "Random-forest top-8": [
+      0.957,
+      0.023
+    ]
+  },
+  "k_curve": {
+    "1": 0.907,
+    "2": 0.934,
+    "3": 0.941,
+    "4": 0.941,
+    "5": 0.944,
+    "6": 0.948,
+    "8": 0.951,
+    "10": 0.954,
+    "15": 0.954,
+    "20": 0.979,
+    "25": 0.977,
+    "30": 0.976
+  },
+  "pca_manual_check": {
+    "max_ratio_diff": 2.7755575615628914e-17,
+    "axis_corr": [
+      1.0,
+      1.0
+    ]
+  },
+  "pca_bc_var": {
+    "pc1": 0.443,
+    "pc2": 0.19,
+    "comp_for_80": 5,
+    "comp_for_90": 7,
+    "comp_for_95": 10
+  },
+  "pc1_top_loadings": {
+    "most_negative": {
+      "smoothness error": 0.015,
+      "texture error": 0.017,
+      "symmetry error": 0.042
+    },
+    "most_positive": {
+      "worst concave points": 0.251,
+      "mean concavity": 0.258,
+      "mean concave points": 0.261
+    }
+  },
+  "pca_bc_acc": {
+    "all_30": 0.976,
+    "1": 0.914,
+    "2": 0.951,
+    "3": 0.951,
+    "5": 0.971,
+    "7": 0.97,
+    "10": 0.979,
+    "15": 0.979,
+    "30": 0.976
+  },
+  "pca_digits_comp_for_90_95": [
+    31,
+    40
+  ],
+  "wine_lda_ratio": [
+    0.687,
+    0.313
+  ],
+  "wine_lda_manual_corr": [
+    1.0,
+    1.0
+  ],
+  "wine_2d_knn_acc": {
+    "LDA": 0.991,
+    "PCA": 0.959
+  },
+  "swiss_trust": {
+    "PCA": 0.931,
+    "t-SNE": 1.0,
+    "UMAP": 0.999
+  },
+  "swiss_unrolling_corr": {
+    "PCA": 0.218,
+    "t-SNE": 0.883,
+    "UMAP": 0.949
+  },
+  "digits_2d": {
+    "PCA": {
+      "trust": 0.816,
+      "knn": 0.556
+    },
+    "t-SNE p=5": {
+      "trust": 0.982,
+      "knn": 0.973
+    },
+    "t-SNE p=30": {
+      "trust": 0.986,
+      "knn": 0.973
+    },
+    "t-SNE p=100": {
+      "trust": 0.984,
+      "knn": 0.965
+    },
+    "UMAP": {
+      "trust": 0.976,
+      "knn": 0.977
+    }
+  },
+  "tsne_kl_p30": 0.837,
+  "umap_params": {
+    "n_neighbors=5, min_dist=0.1": {
+      "trust": 0.977,
+      "knn": 0.978
+    },
+    "n_neighbors=15, min_dist=0.1": {
+      "trust": 0.976,
+      "knn": 0.977
+    },
+    "n_neighbors=50, min_dist=0.5": {
+      "trust": 0.96,
+      "knn": 0.963
+    }
+  },
+  "umap_transform_knn": 0.969,
+  "recon_mse": {
+    "code_2": {
+      "autoencoder": 0.0561,
+      "pca": 0.0547
+    },
+    "code_8": {
+      "autoencoder": 0.0282,
+      "pca": 0.0248
+    },
+    "code_16": {
+      "autoencoder": 0.0189,
+      "pca": 0.0121
+    }
+  },
+  "ae2_knn_acc": 0.571,
+  "ica_match": {
+    "ICA": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "PCA": [
+      0.719,
+      0.757,
+      0.664
+    ]
+  }
+}

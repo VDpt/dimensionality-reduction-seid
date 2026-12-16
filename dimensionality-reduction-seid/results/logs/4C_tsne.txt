@@ -1,0 +1,16 @@
+
+======================================================================
+4C  t-SNE  -  (a) Swiss roll
+======================================================================
+PCA    trustworthiness 0.931   unrolling correlation 0.218
+t-SNE  trustworthiness 1.0   unrolling correlation 0.883
+  [saved] results/4C_swiss_roll_pca_tsne.png
+
+======================================================================
+4C  t-SNE  -  (b) Digits and the perplexity
+======================================================================
+PCA {'trust': 0.816, 'knn': 0.556}
+t-SNE perplexity   5: {'trust': 0.982, 'knn': 0.973}   KL divergence 0.977   (5s)
+t-SNE perplexity  30: {'trust': 0.986, 'knn': 0.973}   KL divergence 0.837   (7s)
+t-SNE perplexity 100: {'trust': 0.984, 'knn': 0.965}   KL divergence 0.726   (11s)
+  [saved] results/4C_tsne_digits.png

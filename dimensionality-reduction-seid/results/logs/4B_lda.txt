@@ -1,0 +1,13 @@
+
+======================================================================
+4B  LDA  -  Wine (13 features, 3 classes)
+======================================================================
+shape: (178, 13) | classes: ['class_0', 'class_1', 'class_2']
+
+from scratch - two largest eigenvalues: [9.082 4.128] (the others are ~0, because C - 1 = 2)
+sklearn LDA explained variance ratio: [0.687 0.313]
+axis correlation manual vs sklearn   : [1. 1.]
+
+7-NN accuracy on 2 PCA components: 0.959
+7-NN accuracy on 2 LDA components: 0.991
+  [saved] results/4B_pca_vs_lda.png

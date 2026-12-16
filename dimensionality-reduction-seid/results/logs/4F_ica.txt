@@ -1,0 +1,9 @@
+
+======================================================================
+4F  ICA  -  three sources, three microphones
+======================================================================
+sources (3000, 3) -> mixtures (3000, 3)
+best |correlation| of each true source with the recovered signals
+  ICA: [1.0, 1.0, 1.0]
+  PCA: [0.719, 0.757, 0.664]
+  [saved] results/4F_ica.png

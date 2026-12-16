@@ -1,0 +1,22 @@
+
+======================================================================
+4D  UMAP  -  (a) Swiss roll (PCA, t-SNE and UMAP side by side)
+======================================================================
+PCA    trustworthiness 0.931   unrolling correlation 0.218
+t-SNE  trustworthiness 1.0   unrolling correlation 0.883
+UMAP   trustworthiness 0.999   unrolling correlation 0.949
+  [saved] results/4D_swiss_roll_comparison.png
+
+======================================================================
+4D  UMAP  -  (b) Digits and the two parameters
+======================================================================
+n_neighbors= 5 min_dist=0.1: {'trust': 0.977, 'knn': 0.978}
+n_neighbors=15 min_dist=0.1: {'trust': 0.976, 'knn': 0.977}
+n_neighbors=50 min_dist=0.5: {'trust': 0.96, 'knn': 0.963}
+  [saved] results/4D_umap_digits.png
+
+======================================================================
+4D  UMAP  -  (c) .transform() on NEW data (t-SNE cannot do this)
+======================================================================
+fit on 1437 images, transformed 360 unseen images -> 10-NN accuracy 0.969
+  [saved] results/4D_umap_transform.png

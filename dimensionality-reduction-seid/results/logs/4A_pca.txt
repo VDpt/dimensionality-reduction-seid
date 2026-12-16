@@ -1,0 +1,34 @@
+
+======================================================================
+4A  PCA  -  step 1: PCA from scratch (to see HOW it works)
+======================================================================
+manual  variance ratios (PC1..PC5): [0.1203 0.0956 0.0844 0.065  0.0486]
+sklearn variance ratios (PC1..PC5): [0.1203 0.0956 0.0844 0.065  0.0486]
+largest difference : 2.78e-17
+axis correlation manual vs sklearn (sign may flip): [1. 1.]
+
+======================================================================
+4A  PCA  -  step 2: Breast Cancer (30 -> k features)
+======================================================================
+PC1 explains 44.3%, PC2 19.0%
+components for 80% / 90% / 95% variance: 5 / 7 / 10
+PC1 loadings - smallest: {'smoothness error': 0.015, 'texture error': 0.017, 'symmetry error': 0.042}
+PC1 loadings - largest : {'worst concave points': 0.251, 'mean concavity': 0.258, 'mean concave points': 0.261}
+all PC1 loadings positive: True
+
+CV accuracy, all 30 features: 0.976
+CV accuracy,  1 components : 0.914
+CV accuracy,  2 components : 0.951
+CV accuracy,  3 components : 0.951
+CV accuracy,  5 components : 0.971
+CV accuracy,  7 components : 0.97
+CV accuracy, 10 components : 0.979
+CV accuracy, 15 components : 0.979
+CV accuracy, 30 components : 0.976
+  [saved] results/4A_pca_breast_cancer.png
+
+======================================================================
+4A  PCA  -  step 3: Digits ('eigen-digits')
+======================================================================
+Digits: 31 components keep 90% variance, 40 keep 95% (of 64)
+  [saved] results/4A_eigen_digits.png

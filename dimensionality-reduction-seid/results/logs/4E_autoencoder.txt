@@ -1,0 +1,14 @@
+
+======================================================================
+4E  AUTOENCODER  -  Digits (64 -> code -> 64)
+======================================================================
+train (1347, 64)   test (450, 64)
+
+code size | autoencoder MSE | PCA MSE
+        2 |          0.0561 | 0.0547
+        8 |          0.0282 | 0.0248
+       16 |          0.0189 | 0.0121
+
+10-NN accuracy on the 2-D code (test images): 0.571
+  [saved] results/4E_reconstruction.png
+  [saved] results/4E_code_and_loss.png
